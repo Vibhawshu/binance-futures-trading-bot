@@ -1,0 +1,48 @@
+2026-06-01 14:30:15 | INFO     | bot.client:__init__:36 | Binance Futures client initialized for testnet
+2026-06-01 14:30:15 | INFO     | bot.orders:__init__:22 | Order manager initialized
+2026-06-01 14:30:15 | INFO     | bot.orders:place_market_order:35 | Placing MARKET order: BUY 0.001 BTCUSDT
+2026-06-01 14:30:15 | DEBUG    | bot.client:_make_request:90 | API Request: POST /fapi/v1/order
+2026-06-01 14:30:15 | DEBUG    | bot.client:_make_request:91 | Request params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1780304415000, 'signature': 'abc123def456...'}
+2026-06-01 14:30:16 | DEBUG    | bot.client:_make_request:107 | Response status: 200
+2026-06-01 14:30:16 | DEBUG    | bot.client:_make_request:108 | Response body: {"orderId":123456789,"symbol":"BTCUSDT","status":"FILLED","executedQty":"0.001","avgPrice":"69350.25"}
+2026-06-01 14:30:16 | INFO     | bot.client:place_order:181 | Order placed successfully. Order ID: 123456789
+2026-06-01 14:30:16 | INFO     | bot.orders:place_market_order:47 | MARKET order successful: 123456789
+2026-06-01 14:30:16 | INFO     | cli:place_order:117 | CLI command completed successfully: BTCUSDT BUY MARKET
+---
+2026-06-01 14:32:22 | INFO     | bot.orders:place_limit_order:79 | Placing LIMIT order: SELL 0.001 BTCUSDT @ 75000.0
+2026-06-01 14:32:22 | DEBUG    | bot.client:_make_request:90 | API Request: POST /fapi/v1/order
+2026-06-01 14:32:22 | DEBUG    | bot.client:_make_request:91 | Request params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 75000.0, 'timeInForce': 'GTC', 'timestamp': 1780304542000, 'signature': 'xyz789abc123...'}
+2026-06-01 14:32:23 | DEBUG    | bot.client:_make_request:107 | Response status: 200
+2026-06-01 14:32:23 | DEBUG    | bot.client:_make_request:108 | Response body: {"orderId":123456790,"symbol":"BTCUSDT","status":"NEW","executedQty":"0","avgPrice":"0"}
+2026-06-01 14:32:23 | INFO     | bot.client:place_order:181 | Order placed successfully. Order ID: 123456790
+2026-06-01 14:32:23 | INFO     | bot.orders:place_limit_order:94 | LIMIT order successful: 123456790
+2026-06-01 14:32:23 | INFO     | cli:place_order:117 | CLI command completed successfully: BTCUSDT SELL LIMIT2026-06-01 14:47:37 | INFO     | bot.client:__init__:41 | Binance Futures client initialized for testnet
+2026-06-01 14:47:37 | INFO     | bot.orders:__init__:23 | Order manager initialized
+2026-06-01 14:47:37 | INFO     | bot.orders:place_market_order:45 | Placing MARKET order: BUY 0.001 BTCUSDT
+2026-06-01 14:47:37 | INFO     | bot.client:place_order:192 | Placing MARKET order: BUY 0.001 BTCUSDT
+2026-06-01 14:47:37 | DEBUG    | bot.client:_make_request:92 | API Request: POST /fapi/v1/order
+2026-06-01 14:47:37 | DEBUG    | bot.client:_make_request:93 | Request params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1780305457046, 'signature': '268c0ab984be43a0a87b88660fa8ad8f40766bf9aabfde56bb3b288a0b80a8cb'}
+2026-06-01 14:47:37 | DEBUG    | bot.client:_make_request:106 | Response status: 200
+2026-06-01 14:47:37 | DEBUG    | bot.client:_make_request:107 | Response body: {"orderId":13681035300,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"7EdAWtA5PtB6B2iMrcXykG","price":"0.00","avgPrice":"0.00","origQty":"0.0010","executedQty":"0.0000","cumQty":"0.0000","cumQuote":"0.000000","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updateTime":1780305457553}
+2026-06-01 14:47:37 | INFO     | bot.client:place_order:197 | Order placed successfully. Order ID: 13681035300
+2026-06-01 14:47:37 | INFO     | bot.orders:place_market_order:59 | MARKET order successful: 13681035300
+2026-06-01 14:47:37 | INFO     | __main__:place_order:123 | CLI command completed successfully: BTCUSDT BUY MARKET
+2026-06-01 14:47:48 | INFO     | bot.client:__init__:41 | Binance Futures client initialized for testnet
+2026-06-01 14:47:48 | INFO     | bot.orders:__init__:23 | Order manager initialized
+2026-06-01 14:47:48 | INFO     | bot.orders:place_limit_order:85 | Placing LIMIT order: BUY 0.001 BTCUSDT @ 65000.0
+2026-06-01 14:47:48 | INFO     | bot.client:place_order:192 | Placing LIMIT order: BUY 0.001 BTCUSDT
+2026-06-01 14:47:48 | DEBUG    | bot.client:_make_request:92 | API Request: POST /fapi/v1/order
+2026-06-01 14:47:48 | DEBUG    | bot.client:_make_request:93 | Request params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': 0.001, 'price': 65000.0, 'timeInForce': 'GTC', 'timestamp': 1780305468681, 'signature': 'fe0768ef348dacc3236046d5372a58d19bad09bc2a98a7dde57e9fb96432dfda'}
+2026-06-01 14:47:49 | DEBUG    | bot.client:_make_request:106 | Response status: 200
+2026-06-01 14:47:49 | DEBUG    | bot.client:_make_request:107 | Response body: {"orderId":13681046845,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"9VDh1VqbsQvAm4JF2UGegw","price":"65000.00","avgPrice":"0.00","origQty":"0.0010","executedQty":"0.0000","cumQty":"0.0000","cumQuote":"0.000000","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updateTime":1780305469129}
+2026-06-01 14:47:49 | INFO     | bot.client:place_order:197 | Order placed successfully. Order ID: 13681046845
+2026-06-01 14:47:49 | INFO     | bot.orders:place_limit_order:101 | LIMIT order successful: 13681046845
+2026-06-01 14:47:49 | INFO     | __main__:place_order:123 | CLI command completed successfully: BTCUSDT BUY LIMIT
+2026-06-01 14:59:09 | INFO     | bot.client:__init__:37 | Binance Futures client initialized
+2026-06-01 14:59:09 | INFO     | bot.orders:__init__:20 | Advanced Order Manager initialized
+2026-06-01 15:03:34 | INFO     | bot.client:__init__:37 | Binance Futures client initialized
+2026-06-01 15:03:34 | INFO     | bot.orders:__init__:20 | Advanced Order Manager initialized
+2026-06-01 15:03:35 | INFO     | bot.client:__init__:37 | Binance Futures client initialized
+2026-06-01 15:03:35 | INFO     | bot.orders:__init__:20 | Advanced Order Manager initialized
+2026-06-01 15:03:47 | DEBUG    | bot.client:_make_request:56 | API Request: GET /fapi/v2/balance
+2026-06-01 15:03:47 | DEBUG    | bot.client:_make_request:56 | API Request: GET /fapi/v1/openOrders
